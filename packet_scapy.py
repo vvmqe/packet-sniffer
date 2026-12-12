@@ -1,6 +1,5 @@
 """Uses scapy to sniff packets, IPv4 and IPv6"""
 
-
 from scapy.all import sniff, IP, IPv6, TCP, UDP
 
 # What is being sniffed
